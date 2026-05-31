@@ -1,5 +1,6 @@
 ## Hi there 👋
 
+I am Daksh Sharma, a high school freshman who wants to be the very best, like no one ever was, at math. I like math. I like coding. I like chess. You can look at my projects or linkedin if you want
 <!--
 **DakshSharma304/DakshSharma304** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
